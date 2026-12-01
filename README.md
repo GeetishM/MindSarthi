@@ -172,7 +172,7 @@ graph TD
 ### Setup
 1.  **Clone the Project:**
     ```bash
-    git clone https://github.com/TeamCtrlFreaks/MindSarthi.git
+    git clone https://github.com/GeetishM/MindSarthi.git
     cd MindSarthi
     ```
 2.  **Install Dependencies:**
@@ -215,7 +215,7 @@ We supply a database schema config script that automatically initializes all App
 
 <div align="center">
 
-| [<img src="https://github.com/GeetishM.png" width="90" style="border-radius:50%"/><br/><sub><b>Geetish Mahato</b></sub>](https://github.com/GeetishM) | [<img src="https://github.com/anamikadey099.png" width="90" style="border-radius:50%"/><br/><sub><b>Anamika Dey</b></sub>](https://github.com/anamikadey099) | [<img src="https://github.com/Pragya-Kumar.png" width="90" style="border-radius:50%"/><br/><sub><b>Pragya Kumar</b></sub>](https://github.com/Pragya-Kumar) |
+| [<img src="https://github.com/GeetishM.png" width="90" style="border-radius:50%"/><br/><sub><b>Geetish Mahato</b></sub>](https://github.com/GeetishM) | [<img src="https://github.com/anamikadey2004.png" width="90" style="border-radius:50%"/><br/><sub><b>Anamika Dey</b></sub>](https://github.com/anamikadey2004) | [<img src="https://github.com/Pragya-Kumar.png" width="90" style="border-radius:50%"/><br/><sub><b>Pragya Kumar</b></sub>](https://github.com/Pragya-Kumar) |
 |:---:|:---:|:---:|
 
 *Crafted with 💜. Remember: Mental health matters, and you are never alone. If MindSarthi resonates with you, please consider giving it a ⭐!*
